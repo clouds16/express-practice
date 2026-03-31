@@ -1,0 +1,14 @@
+doctype html
+html
+  head
+    title My Form
+  body
+    h1 Submit Message
+    form(action='/', method='POST')
+      label(for='name') Name:
+      input#name(type='text', name='name')
+      br
+      label(for='message') Message:
+      input#message(type='text', name='message')
+      br
+      button(type='submit') Submit
